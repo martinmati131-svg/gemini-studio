@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Studio Clone",
+  "description": "A web application that mimics the Google AI Studio interface, allowing users to interact with the Gemini family of models with configurable settings and a chat-based UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
